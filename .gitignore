@@ -1,0 +1,40 @@
+# Obsidian: per-device layout and cache
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Secrets never enter git
+.env
+.env.*
+*.key
+*.pem
+.claude/settings.local.json
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+desktop.ini
+Thumbs.db
+
+# Images, video and models stay on disk, out of git
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.heic
+*.bmp
+*.tif
+*.tiff
+*.psd
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+*.bin
