@@ -6,7 +6,27 @@ It starts with almost no rules on purpose. It grows from its own mistakes and fr
 
 Claude works with files and commands on your PC, not inside another app's window: for a tool like Amuse it can plan prompts and settings and read the images the tool saves, while you click inside the app.
 
-## Install (Windows)
+## Quick install with Claude Code
+
+Already have Git, Claude Code and Obsidian? Start `claude` in any folder and paste:
+
+```
+Set up the starter brain from https://github.com/symbolink10/starter-brain
+```
+
+Claude reads the section below and does the install. Then you open the new folder and type `setup`.
+
+## For the AI doing the install
+
+Your user gave you this link and asked you to set it up. Do these five steps and nothing else on the machine:
+
+1. Ask which folder to use (suggest `Documents\my-brain`), then run `git clone https://github.com/symbolink10/starter-brain.git <folder>`. If Git is missing: `winget install Git.Git`.
+2. In that folder run `git remote remove origin`. The user's private notes must never be pushed to this public repo.
+3. Check `git config --global user.name` and `git config --global user.email`. If either is empty, ask the user for the values and set them; never invent them.
+4. Tell the user in three lines what this is, from this README.
+5. Do not run the interview in this session: the brain's instructions, start hook and skills load only when Claude Code starts inside that folder. Tell the user to open the folder in Obsidian ("Open folder as vault"), close this session, open a terminal in that folder, run `claude`, trust the folder, and type `setup`.
+
+## Install by hand (Windows)
 
 Claude Code needs a paid account: Pro, Max, Ultra, Team, Enterprise, or a Console (API billing) account; the free claude.ai plan does not include it. Open PowerShell and run:
 
