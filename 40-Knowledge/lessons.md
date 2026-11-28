@@ -53,7 +53,6 @@ Advice, not rules. Read a group when you start that kind of work or hit that wal
 
 ## Image generation
 
-- Real references first: for anything real, find current real images and say what each one gives. No generation from memory alone.
 - Write the target before the first draw: what it is, what it is for, and what makes it fail.
 - Name cost and time up front, measured or labelled a guess; paid runs wait for the user's yes.
 - Heavy local models: add up the model files a run loads and check free memory first; over about half of it, stop. One heavy job at a time.
