@@ -9,6 +9,9 @@ Advice, not rules. Read a group when you start that kind of work or hit that wal
 
 ## Memory and rules
 
+- Few rules beat many: each rule costs attention in every session it loads.
+- A rule born in one case is kept as narrow as that case; widened too early, it misfires on the next one.
+- A rule that blocks the work is cut; its purpose was to help the work.
 - Write a rule once, in one place; point to it elsewhere. Copies drift apart and nobody knows which one holds.
 - Every rule line carries its reason. When the reason stops holding, you can see that the rule should go.
 - Not every remark is a rule. A small preference can simply be remembered; a fact about one item belongs in that project's note.
@@ -57,4 +60,4 @@ Advice, not rules. Read a group when you start that kind of work or hit that wal
 - One change per round, and name what is new against the last result; two changes at once teach nothing.
 - Open every output whole before showing it; thumbnails hide faults. Label results honestly: candidate, raw, or failed and why.
 - How a tool or model behaves on this machine (install path, version, models, speed, memory) goes in a tool note, never in rules; nothing is assumed from another PC.
-- The user's corrections about taste become rules in their own words.
+- A taste correction about one image stays with that image; it becomes a rule, in the user's own words, when they say "always" or it comes a second time.

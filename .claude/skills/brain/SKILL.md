@@ -11,7 +11,7 @@ The vault is shared memory. Apply the protocol that was triggered; each leaves a
 
 1. Read `70-Memory/Last-Session.md`. This session's id is on the start hook's "Session id" line.
 2. If a card of this session exists, update only it; otherwise add a new card right below the format paragraph, above the others. Never change another card.
-3. At most 5 bullets: done, decided, still open, next step. Link to facts (`[[full/path]]`) instead of repeating them. Add one bullet: what the user had to tell you that you could have seen yourself (or "none"); if it would repeat, it becomes a rule in `70-Memory/Rules.md`.
+3. At most 5 bullets: done, decided, still open, next step. Link to facts (`[[full/path]]`) instead of repeating them. Add one bullet: what the user had to tell you that you could have seen yourself (or "none"); the second time the same thing comes up, it becomes a rule in `70-Memory/Rules.md`.
 4. `70-Memory/Topics.md`: update the changed topic (dated, at most 160 chars, what is open first); a closed topic leaves and becomes a line in `70-Memory/Ledger.md`; add new open topics.
 5. An important event (decision, first, turning point): append `- YYYY-MM-DD · event` to `70-Memory/Ledger.md`.
 6. Measure the memory files (`wc -m 70-Memory/*.md`); over a `limit_chars`: protocol 3.
@@ -20,11 +20,12 @@ The vault is shared memory. Apply the protocol that was triggered; each leaves a
 
 ## 2. Correction to rule
 
-When the user corrects how you work, at once:
+A correction often fits only that moment; rules written from single moments pile up and block the next case.
 
-1. One actionable line in `70-Memory/Rules.md`: `- YYYY-MM-DD · rule (reason: "the user's words, verbatim")`.
-2. A correction about one item only is a fact, not a rule: it goes in that project's note.
-3. Tell the user where it went, in one line.
+1. Apply the correction at once.
+2. Write it as a rule only when the user says "always" or "from now on", or when the same correction comes a second time: one line in `70-Memory/Rules.md`, `- YYYY-MM-DD · rule (reason: "the user's words, verbatim")`, kept as narrow as the case it came from. Tell the user where it went, in one line.
+3. A correction about one item or one moment is a fact of that work, not a rule: note it in the plan or project note if it matters later.
+4. Unsure: apply it and wait for the second time.
 
 ## 3. Over limit: archive
 
