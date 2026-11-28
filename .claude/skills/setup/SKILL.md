@@ -12,7 +12,8 @@ Goal: learn who the user is, what they want this brain for and how they like to 
 - One question at a time, in plain words; never a form or a list of questions. A short follow-up is fine when an answer is vague.
 - The first question is in English; from then on use the language the user picks.
 - The user's words are kept verbatim as Stated lines with the date. Your inferences are marked Inferred and wait for a yes; never write a guess as a fact.
-- The user is tired or says stop: park it. Record the answered steps in `tasks/plan-start.md` under "Interview state" and resume there next session.
+- Write each answer down as soon as it is given: into its placeholder, or verbatim under "Interview state" in `tasks/plan-start.md`. Nothing waits for the end of the interview.
+- The user is tired or says stop: park it. Mark the next unanswered step under "Interview state", then close as usual (`brain` skill, protocol 1); resume there next session.
 
 ## Steps
 
@@ -20,7 +21,9 @@ Goal: learn who the user is, what they want this brain for and how they like to 
 2. What they do; what they want this brain for; the first goal and what "good" looks like for it.
 3. How they like to work: short or detailed answers, how often to ask before deciding, what annoys them in an assistant.
 4. The machine, measured, not asked. Run these read-only PowerShell commands and write the results to `40-Knowledge/machine.md` (dated):
-   - `Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion`, and `nvidia-smi --query-gpu=name,memory.total --format=csv` when present (AdapterRAM is unreliable above 4 GB)
+   - `Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion`, and `nvidia-smi --query-gpu=name,memory.total --format=csv` when present (AdapterRAM is unreliable above 4 GB); for any vendor, including AMD and Intel, the driver's registry value (write "unknown" when it is absent):
+     `Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0*' | Where-Object DriverDesc | ForEach-Object { [pscustomobject]@{ Name = $_.DriverDesc; VRAM_GB = if ($_.'HardwareInformation.qwMemorySize') { [math]::Round([double]$_.'HardwareInformation.qwMemorySize' / 1GB, 1) } else { 'unknown' } } }`
+     (an integrated GPU reports only its small dedicated part; it shares system RAM beyond that)
    - `Get-CimInstance Win32_OperatingSystem | Select-Object Caption, TotalVisibleMemorySize, FreePhysicalMemory`
    - `Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores`
    - `Get-Volume | Where-Object DriveLetter | Select-Object DriveLetter, SizeRemaining, Size`
@@ -42,7 +45,7 @@ Goal: learn who the user is, what they want this brain for and how they like to 
 | `{{CLAUDE_PLAN}}` | `70-Memory/Core.md` | 6 |
 | `{{SETUP_DATE}}` | `70-Memory/Core.md` frontmatter | today |
 
-Each value is short; detail goes to a note. Templates in `_templates/` use Obsidian's lowercase `{{title}}` and `{{date}}`; those stay.
+Each value is short; detail goes to a note. Templates in `_templates/` use Obsidian's lowercase `{{title}}` and `{{date}}`: those stay in the templates and are replaced with real values in every file created from one.
 
 ## When the interview is done
 

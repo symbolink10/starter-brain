@@ -1,9 +1,9 @@
 ---
-title: Lessons from an older brain
+title: Lessons from the author's own setup
 type: note
 created: 2026-11-28
 ---
-# Lessons from an older brain
+# Lessons from the author's own setup
 
 Advice, not rules. Read a group when you start that kind of work or hit that wall; adopt a line as a rule only when your own experience or your user says so.
 
@@ -49,7 +49,7 @@ Advice, not rules. Read a group when you start that kind of work or hit that wal
 - Gate a push, deploy or install on green tests (`&&`, not `;`).
 - Anything slower than about two seconds should show progress; a silent wait reads as a freeze.
 - Images, video and model files stay out of git; they bloat the repo and cannot be diffed.
-- A feature that pulls in a new legal regime (payments, health data, another country) gets its cost named before any build.
+- A feature that brings in new legal duties (payments, personal data, a new country) gets its cost named before any build.
 
 ## Image generation
 

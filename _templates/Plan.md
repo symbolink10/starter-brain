@@ -19,8 +19,6 @@ Why (the user's words, dated):
 - [ ] 1
 - [ ] 2
 
-## Risks only the real device or tool can show
-
 ## Log
 
 - YYYY-MM-DD · done: … · checked: … · not checked: … · open: …
